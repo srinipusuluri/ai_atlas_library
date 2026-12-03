@@ -22,10 +22,59 @@ a{color:inherit}.wrap{max-width:1240px;margin:auto;padding:24px}.top{display:fle
 }
 @media(max-width:390px){.tabs{grid-template-columns:1fr}}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-art{min-height:210px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.wrap{padding:16px}.top{margin-bottom:30px}.brand{font-size:15px}.hero h1{font-size:42px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.topright .select{max-width:115px}.hero-art{min-height:180px}.book{min-height:220px}}
+
+/* Featured author collection */
+.creator-shelf{margin:0 0 28px;padding:20px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(125deg,color-mix(in srgb,var(--accent) 16%,var(--panel)),var(--panel) 58%,color-mix(in srgb,var(--b) 9%,var(--panel)));box-shadow:var(--shadow);position:relative;overflow:hidden}
+.creator-shelf:after{content:"";position:absolute;width:210px;height:210px;right:-75px;top:-110px;border:1px solid color-mix(in srgb,var(--b) 35%,transparent);border-radius:50%;box-shadow:0 0 0 22px color-mix(in srgb,var(--a) 5%,transparent),0 0 0 46px color-mix(in srgb,var(--b) 4%,transparent);pointer-events:none}
+.creator-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--b);font-weight:850}
+.creator-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin:5px 0 15px;position:relative;z-index:1}
+.creator-heading h2{font-size:22px;letter-spacing:-.04em;margin:0}
+.creator-heading p{font-size:12px;color:var(--muted);margin:4px 0 0}
+.creator-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;position:relative;z-index:1}
+.creator-card{border:1px solid var(--line);border-radius:16px;padding:16px;background:color-mix(in srgb,var(--panel) 88%,transparent);display:flex;gap:13px;align-items:center;min-width:0;transition:.2s}
+.creator-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--b) 55%,var(--line))}
+.creator-icon{width:43px;height:43px;flex:0 0 43px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),#3e8fba);color:white;font-size:19px;font-weight:900}
+.creator-copy{min-width:0;flex:1}
+.creator-copy strong{display:block;font-size:14px;line-height:1.25}
+.creator-copy span{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.creator-open{color:var(--b);text-decoration:none;font-weight:800;font-size:12px;white-space:nowrap}
+.creator-open:hover{text-decoration:underline}
+@media(max-width:650px){.creator-links{grid-template-columns:1fr}.creator-heading{align-items:flex-start;flex-direction:column}.creator-shelf{padding:16px}}
+
 </style></head>
 <body data-theme="dark"><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">A</div><div>AI ATLAS <span class="grad">LIBRARY</span><div style="font-size:10px;color:var(--muted);font-weight:600;letter-spacing:.12em">OPEN KNOWLEDGE • PRACTICAL ENGINEERING</div></div></div><div class="topright"><select class="select" id="theme" aria-label="Choose theme"><option value="dark">Midnight</option><option value="light">Light</option><option value="ocean">Ocean</option></select></div></header>
 <section class="hero"><div><div class="eyebrow">THE OPEN AI LEARNING COLLECTION · 2026 EDITION</div><h1>Explore the ideas.<br><span class="grad">Build what’s next.</span></h1><p>A free-only digital library of books, research papers and technical learning resources — covering AI, mathematics, Python, TypeScript, agentic systems, cloud architecture and AI security. No paid-book links and no pirated copies.</p></div><div class="hero-art"><div class="orb"></div><span class="float f1">MACHINE LEARNING</span><span class="float f2">LLM + RAG</span><span class="float f3">AGENTIC AI</span><span class="float f4">AI ARCHITECTURE</span></div></section>
+
+<section class="creator-shelf" aria-label="Srini Pusuluri AI publications and field guides">
+  <div class="creator-kicker">Featured creator collection</div>
+  <div class="creator-heading">
+    <div>
+      <h2>Srini Pusuluri <span class="grad">AI Books & Field Guides</span></h2>
+      <p>Practical AI learning resources, playbooks and quick-reference material.</p>
+    </div>
+    <span class="pill">Community learning</span>
+  </div>
+  <div class="creator-links">
+    <article class="creator-card">
+      <div class="creator-icon" aria-hidden="true">▤</div>
+      <div class="creator-copy">
+        <strong>Srini Pusuluri AI Books</strong>
+        <span>AI book collection and learning repository</span>
+      </div>
+      <a class="creator-open" href="https://github.com/srinipusuluri/ai_books" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+    </article>
+    <article class="creator-card">
+      <div class="creator-icon" aria-hidden="true">⌁</div>
+      <div class="creator-copy">
+        <strong>Srini Pusuluri Field Guides & Shortcuts</strong>
+        <span>AI field guides, quick references and shortcuts · 2027</span>
+      </div>
+      <a class="creator-open" href="https://github.com/srinipusuluri/ai-field-guide-2027" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+    </article>
+  </div>
+</section>
+
 <div class="stats"><div class="stat"><strong id="total">30+</strong><span>Books & research papers</span></div><div class="stat"><strong>12</strong><span>Learning domains</span></div><div class="stat"><strong>Direct-source</strong><span>External source links</span></div><div class="stat"><strong>Free-first</strong><span>Open access focus</span></div></div>
 <div class="toolbar"><div class="searchbox"><input id="search" class="search" type="search" placeholder="Search titles, authors, topics, GitHub…" aria-label="Search library"></div><div class="count" id="count" aria-live="polite"></div></div>
 <button class="tab-toggle" id="tabToggle" type="button" aria-expanded="false" aria-controls="tabs">
